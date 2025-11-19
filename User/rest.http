@@ -1,0 +1,31 @@
+#######################
+POST http://localhost:5000/api/add_user
+Content-Type: application/json
+
+{
+  "full_name": "admin",
+  "department": "INFORMATION TECHNOLOGY ",
+  "college": "MUTHAYAMMAL ENGINEERING COLLEGE",
+  "email": "admin@gmail.com",
+  "password": "1234",
+  "rollno" : "4321"
+}
+
+########################
+POST http://localhost:5000/api/login
+Content-Type: application/json
+
+{
+  "email": "test@gmail.com",
+  "password": "1234"
+}
+
+
+##################
+
+GET http://localhost:5000/api/get_user_by_id/ea8ffe88-2e17-47a7-a209-8f27759ffa6b\
+
+
+##################
+
+GET http://localhost:5000/api/read_all_users

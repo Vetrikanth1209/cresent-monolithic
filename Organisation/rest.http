@@ -1,0 +1,18 @@
+############
+POST http://localhost:3000/api/create_org
+Content-Type: application/json
+
+{
+  "org_name": "Muthayammal Engineering College",
+  "org_address": "Rasipuram",
+  "org_email": "meceng@gmail.com",
+  "org_contact": "45675432",
+  "org_associated_date": "2025-03-16"
+
+}
+
+##################
+GET http://localhost:3000/api/get_all_org_name
+
+################
+GET http://localhost:5000/api/get_org_name_by_id/8e42022a-9509-496a-874e-f104896ad4ca
